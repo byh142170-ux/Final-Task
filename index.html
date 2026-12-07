@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرفة نتيجة الطالب</title>
+</head>
+<body>
+
+    <h2>التحقق من نتيجة الطالب</h2>
+
+    <!-- زر الترحيب -->
+    <button onclick="sayHello()">اضغط للترحيب</button>
+    <br><br>
+
+    <input type="number" id="score" placeholder="ادخل الدرجة (100)">
+    <button onclick="checkGrade()">اعرف النتيجة</button>
+    <p id="result">النتيجة: </p>
+
+    <script>
+        // دالة الترحيب
+        function sayHello() {
+            alert("أهلاً وسهلاً بك أيها الطالب");
+        }
+
+        function checkGrade() {
+            // جلب النتيجة من مربع الإدخال وتحويلها إلى رقم
+            let degree = Number(document.getElementById("score").value);
+            // إظهار النتيجة في الشرط
+            if (degree >= 50) {
+                document.getElementById("result").innerText = "النتيجة: مبروك ناجح";
+            } else {
+                document.getElementById("result").innerText = "النتيجة: آسف راسب";
+            }
+        }
+    </script>
+
+</body>
+</html>
